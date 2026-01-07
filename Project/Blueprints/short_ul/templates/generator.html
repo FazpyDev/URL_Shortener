@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}URL shortener{% endblock %}
+
+{% block content %}
+
+    <div id="container">
+        <form action="{{url_for("link.generator")}}", method="post"> 
+            <h1>Shorten Url</h1> <hr> <br>
+            <label for="">Original Link</label>
+            <input type="url" required="required" name="oglink" placeholder="Original Link"> <br>
+            <input type="submit" value="Shorten"> <br>
+            <h1>
+                {% if url %}
+                    link: {{url}}
+                {% endif %}</h1>
+        </form> 
+        
+    </div>
+
+
+{% endblock %}

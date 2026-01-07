@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Stack+Sans+Text:wght@200..700&display=swap');
+
+
+* {
+    margin: 0px;
+}
+
+h1 {
+    color: #FFC700;
+}
+
+a {
+    cursor: pointer;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    color: #1F1F1F;
+    text-decoration: none;
+    font-size: 30px;
+    margin: 20px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+
+nav {
+    display: flex;           /* use flex, not flexbox */
+    width: 100vw;
+    background-color: #FFC700;
+    align-items: center;     /* vertically center items */
+}
+
+nav a:first-child {
+    margin-right: auto;      /* pushes the rest of the links to the right */
+}
+
+body {
+    padding: 0%;
+    background-color: #1A1A1D;
+}
+
+#container {
+    display: flex;
+    justify-content: center; /* horizontal center */
+
+    align-items: center;     /* vertical center */
+    min-height: 100vh;     
+    padding: 1rem;      /* full viewport height */   
+}
+
+form {
+    background-color: #1d1d20;
+    width: min(90%, 600px);
+
+    min-height: 600px;
+    height: auto;
+    border-radius: 20px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    color: #E6E6E6;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+@media only screen and (max-width: 600px) {
+    form {width: 100vw;}
+}
+
+form input {
+    align-self: center;
+}
+
+form input:not([type="submit"]) {
+  /* styles for all inputs except the submit button */
+  -webkit-appearance: none; /* remove default browser styles */
+  -moz-appearance: none;
+  appearance: none;
+  background-color: #2C2C2C;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 12px;
+  outline: none;
+  box-shadow: none;
+  width: 90%; 
+  height: 50px;
+  margin-bottom: 5%;
+  color: #f3f3f3;     
+  font-family: "Rubik";
+  font-size: large;
+}
+
+
+form input[type="submit"] {
+    -webkit-appearance: none; /* remove default browser styles */
+    -moz-appearance: none;
+    appearance: none;
+    width: 50%;
+    border: none;             /* remove border */
+    outline: none;            /* remove focus outline */
+    background: #FFC700;      /* yellow accent */
+    color: #202020;           /* dark text */
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+form input[type="submit"]:hover{
+    transform: scale(1.05);
+    background-color: #e2b101;
+}
+
+
+
+form hr {
+    width: 80%;
+    border: 1px solid #2C2C2C;
+    align-self: center;
+}
+
+form label {
+    padding-left: 4%;
+    color: #E6E6E6;
+}
+
+form h1 {
+    padding-top: 10%;
+    align-self: center;
+    font-size: 50px;
+}
